@@ -1,5 +1,3 @@
- Information about a tuple
-
 # `tuple::size`
 
 **Synopsis:**
