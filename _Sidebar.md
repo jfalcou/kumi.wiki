@@ -3,10 +3,8 @@
 ***
 **Reference**
   * [**Tuple creation**](https://github.com/jfalcou/kumi/wiki/TupleCreation)
-  + **Access a tuple elements**
-    + [`get`](#get)
-    + [`tuple::operator[]`](#tupleoperator)
-    + [Structured Bindings](#structured-bindings)
+  * [**Access a tuple elements**](https://github.com/jfalcou/kumi/wiki/Accessing-tuple's-element)
+ 
   + **Information about a tuple**
     + [`tuple::size`](#tuplesize)
     + [`tuple::empty`](#tupleempty)
