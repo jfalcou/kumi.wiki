@@ -6,10 +6,6 @@
   * [**Tuple Properties**](https://github.com/jfalcou/kumi/wiki/Tuple-Properties)
   * [**Access a tuple elements**](https://github.com/jfalcou/kumi/wiki/Accessing-tuple's-element)
  
-  + **Information about a tuple**
-    + [`tuple::size`](#tuplesize)
-    + [`tuple::empty`](#tupleempty)
-    + [Standard library integration](#standard-library-integration)</td>
   + **Tuple conversions**
     + [`tuple::cast`](#tuplecast)
     + [`tuple_cast`](#tuple_cast)
