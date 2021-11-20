@@ -2,11 +2,7 @@
   * [**Installation Process**](https://github.com/jfalcou/kumi/wiki/Installation-Process)
 ***
 **Reference**
-  + [**Tuple creation**](https://github.com/jfalcou/kumi/wiki/TupleCreation)
-    + [Aggregate construction](#aggregate-construction)
-    + [`make_tuple`](#make_tuple)
-    + [`tie`](#tie)
-    + [`forward_as_tuple`](#forward_as_tuple)
+  * [**Tuple creation**](https://github.com/jfalcou/kumi/wiki/TupleCreation)
   + **Access a tuple elements**
     + [`get`](#get)
     + [`tuple::operator[]`](#tupleoperator)
