@@ -1,5 +1,5 @@
 # Aggregate construction
-The simplest way to construct a `kumi::tuple` is to construct it as an aggregate.
+The main way to construct a `kumi::tuple` is to construct it as an aggregate.
 
 [**Example:**](https://godbolt.org/z/3asT8jajK)
 ```c++
