@@ -2,7 +2,7 @@
   * [**Installation Process**](https://github.com/jfalcou/kumi/wiki/Installation-Process)
 ***
 **Reference**
-  * [**Tuple creation**](https://github.com/jfalcou/kumi/wiki/Tuple-Creation)
+  * [**Tuple creation**](https://github.com/jfalcou/kumi/wiki/Creating-a-Tuple)
   * [**Tuple Properties**](https://github.com/jfalcou/kumi/wiki/Tuple-Properties)
   * [**Access a tuple elements**](https://github.com/jfalcou/kumi/wiki/Accessing-tuple's-element)
  
