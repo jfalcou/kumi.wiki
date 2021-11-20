@@ -1,7 +1,9 @@
 # Requirements
 
 **KUMI** requires a C++20 conformant compiler. 
-It is currently tested on latest MSVC, g++ 11 and clang++ 12.
+It is currently tested on : 
+  * g++ 11 
+  * clang++ 12.
 
 # Direct file download
 
