@@ -1,3 +1,29 @@
+
+# Standard library integration
+`kumi::tuple` is compatible with the standard traits pertaining to tuple manipulation, namely
+`std::tuple_size` and `std::tuple_element`
+
+[**Example:**](https://godbolt.org/z/9x9PbxafT)
+```c++
+#include <kumi.hpp>
+#include <iostream>
+
+int main()
+{
+  kumi::tuple t = { 1, 2.3, 4.5f, '6' };
+  using type = decltype(t);
+
+  std::cout << std::tuple_size<type>::value << "\n";
+  std::cout << std::boolalpha << std::is_same_v<std::tuple_element_t<1,type>,double> << "\n";
+}
+```
+
+**Expected output:**
+```bash
+4
+true
+```
+
 # `tuple::size`
 
 **Synopsis:**
@@ -55,30 +81,5 @@ int main()
 **Expected output:**
 ```bash
 false
-true
-```
-
-# Standard library integration
-`kumi::tuple` is compatible with the standard traits pertaining to tuple manipulation, namely
-`std::tuple_size` and `std::tuple_element`
-
-[**Example:**](https://godbolt.org/z/9x9PbxafT)
-```c++
-#include <kumi.hpp>
-#include <iostream>
-
-int main()
-{
-  kumi::tuple t = { 1, 2.3, 4.5f, '6' };
-  using type = decltype(t);
-
-  std::cout << std::tuple_size<type>::value << "\n";
-  std::cout << std::boolalpha << std::is_same_v<std::tuple_element_t<1,type>,double> << "\n";
-}
-```
-
-**Expected output:**
-```bash
-4
 true
 ```
