@@ -1,5 +1,3 @@
-**KUMI** tuple can be created by various means:
-
 # Aggregate construction
 The simplest way to construct a `kumi::tuple` is to construct it as an aggregate.
 
