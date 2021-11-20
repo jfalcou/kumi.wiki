@@ -3,6 +3,7 @@
 ***
 **Reference**
   * [**Tuple creation**](https://github.com/jfalcou/kumi/wiki/TupleCreation)
+  * [**Tuple Properties**](https://github.com/jfalcou/kumi/wiki/TupleProperties)
   * [**Access a tuple elements**](https://github.com/jfalcou/kumi/wiki/Accessing-tuple's-element)
  
   + **Information about a tuple**
