@@ -1,8 +1,6 @@
-# Creating `kumi::tuple`
-
 **KUMI** tuple can be created by various means:
 
-## Aggregate construction
+# Aggregate construction
 The simplest way to construct a `kumi::tuple` is to construct it as an aggregate.
 
 [**Example:**](https://godbolt.org/z/3asT8jajK)
@@ -41,7 +39,7 @@ int main()
 ( 1 2.3 4.5 6)
 ```
 
-## `make_tuple`
+# `make_tuple`
 
 **Synopsis:**
 ```c++
@@ -68,7 +66,7 @@ int main()
 ( 1 2.3 4.5 6)
 ```
 
-#### `tie`
+# `tie`
 
 **Synopsis:**
 ```c++
@@ -104,7 +102,7 @@ int main()
 1 2.3 4.56
 ```
 
-## `forward_as_tuple`
+# `forward_as_tuple`
 
 **Synopsis:**
 ```c++
