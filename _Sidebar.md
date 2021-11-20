@@ -1,5 +1,5 @@
-  * [Home](https://github.com/jfalcou/kumi/wiki/Home)
-  * [Installation](https://github.com/jfalcou/kumi/wiki/Installation-Process)
+  * [**Home**](https://github.com/jfalcou/kumi/wiki/Home)
+  * [**Installation Process**](https://github.com/jfalcou/kumi/wiki/Installation-Process)
 ***
 **Reference**
   + [**Tuple creation**](https://github.com/jfalcou/kumi/wiki/TupleCreation)
