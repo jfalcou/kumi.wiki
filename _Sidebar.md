@@ -1,5 +1,5 @@
   * [Home](https://github.com/jfalcou/kumi/wiki/Home)
-
+  * [Installation](https://github.com/jfalcou/kumi/wiki/Install)
 ***
 **Quick Start**
   + **Tuple creation**
