@@ -6,3 +6,12 @@
 
 **KUMI** is a fancy C++20 implementation of a tuple-like class. It tries to be as close to `std::tuple` as possible but also wants to compile faster, uses a better C++20 oriented interface, and new features for manipulating, rebuilding, or accessing tuples and sub-tuples to improve quality of life.
 
+## Supported Compilers
+
+## Installation Process
+
+### Direct file download
+
+### CMake `FetchContent`
+
+### Repository cloning
