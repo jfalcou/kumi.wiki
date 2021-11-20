@@ -2,7 +2,7 @@
   * [Installation](https://github.com/jfalcou/kumi/wiki/Install)
 ***
 **Reference**
-  + **Tuple creation**
+  + [**Tuple creation**](https://github.com/jfalcou/kumi/wiki/TupleCreation)
     + [Aggregate construction](#aggregate-construction)
     + [`make_tuple`](#make_tuple)
     + [`tie`](#tie)
