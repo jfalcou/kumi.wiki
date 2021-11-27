@@ -1,7 +1,3 @@
-
-  + **Tuple conversions**
-    + [`tuple::cast`](#tuplecast)
-    + [`tuple_cast`](#tuple_cast)
  + **Tuple concatenation**
     + [`cat`](#cat)
     + [`operator|`](#operator)
